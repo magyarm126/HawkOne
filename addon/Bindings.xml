@@ -1,0 +1,4 @@
+
+<Bindings>
+    <Binding name="CLICK HawkOneQueueButton:LeftButton" category="HawkOne"/>
+</Bindings>

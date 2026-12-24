@@ -1,0 +1,11 @@
+
+## Interface: 16001
+## Title: HawkOne
+## Notes: Melee Survival Hunter rotation
+## Author: Rayd Lead
+## Version: 1.0.0
+## SavedVariables: HawkOneDB
+## IconTexture: Interface\Icons\Ability_Hunter_SwiftStrike
+
+RotationEngine.lua
+HawkOne.lua
